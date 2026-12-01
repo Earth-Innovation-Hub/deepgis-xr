@@ -1,3 +1,5 @@
+> **Archived.** DeepGIS-XR is now developed at [DREAMS-lab/deepgis](https://github.com/DREAMS-lab/deepgis), whose master carries this repository's full history. Open issues and pull requests there.
+
 # DeepGIS-XR
 
 **Demo clip:** 
